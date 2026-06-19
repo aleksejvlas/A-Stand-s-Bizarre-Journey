@@ -1,0 +1,21 @@
+filename = 'moonlight-1.20-2.16.23-fabric.jar'
+name = 'Moonlight Lib'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.20-2.16.23-fabric'
+
+[download]
+hash = '7fbe9588638cbd57105860bbf0757b24eba80fecd603d0090bd04ab3d09484a1fd2ee46872324ce8b7e4efe651ac3ad9b2f2901f6d07bc069e2b9e5a8775f7b6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/twkfQtEc/versions/FVm5JOlB/moonlight-1.20-2.16.23-fabric.jar'
+
+[update.modrinth]
+mod-id = 'twkfQtEc'
+version = 'FVm5JOlB'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

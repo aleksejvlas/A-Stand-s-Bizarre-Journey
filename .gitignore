@@ -1,0 +1,70 @@
+# PrismLauncher / Minecraft instance
+# Keep modpack configs and metadata, ignore local runtime files.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*~
+
+# Player-local Minecraft files
+/options.txt
+/optionsof.txt
+/servers.dat
+/servers.dat_old
+/usercache.json
+/usernamecache.json
+/realms_persistence.json
+/launcher_profiles.json
+/patchouli_data.json
+
+# Worlds, screenshots, logs and reports
+/saves/
+/screenshots/
+/logs/
+/crash-reports/
+/debug/
+/replay_recordings/
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Runtime caches / generated data
+/assets/
+/libraries/
+/versions/
+/cache/
+/caches/
+/downloads/
+/temp/
+/tmp/
+/webcache/
+/modernfix/
+/.mixin.out/
+/.fabric/
+/.quilt/
+/.forge/
+
+# Launcher/runtime lock files
+/*.lock
+/launcher_log.txt
+/launcher_log.txt.old
+
+# Local archives and backups in the instance root
+/*.zip
+/*.7z
+/*.rar
+/*.tar
+/*.tar.gz
+
+# Mod .jar files are usually large and may have redistribution limits.
+# Remove these rules if you intentionally want to track the actual mod files.
+/mods/*.jar
+/coremods/*.jar
