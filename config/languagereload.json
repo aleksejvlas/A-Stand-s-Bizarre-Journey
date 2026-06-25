@@ -2,10 +2,10 @@
   "version": 1,
   "multilingualItemSearch": true,
   "removableDefaultLanguage": false,
-  "fallbacks": [],
-  "previousFallbacks": [
+  "fallbacks": [
     "en_us"
   ],
-  "language": "en_us",
-  "previousLanguage": "uk_ua"
+  "previousFallbacks": [],
+  "language": "uk_ua",
+  "previousLanguage": "en_us"
 }
